@@ -230,7 +230,8 @@ p { margin: 0 0 1em; }
 }
 
 /* ---------- Team ---------- */
-.team { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1.25rem; }
+.team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; max-width: 780px; }
+@media (max-width: 600px) { .team { grid-template-columns: 1fr; } }
 .member { text-align: center; padding: 2rem 1.25rem; }
 .avatar {
   width: 88px; height: 88px; border-radius: 50%; margin: 0 auto 1rem;
