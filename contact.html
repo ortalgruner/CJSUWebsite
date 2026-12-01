@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Get Involved | Calgary Jews Stand United</title>
-  <meta name="description" content="Volunteer, donate, join the mailing list or contact Calgary Jews Stand United.">
+  <meta name="description" content="New to Calgary? Part of a Jewish organization? Volunteer, donate, join the mailing list or contact Calgary Jews Stand United.">
   <link rel="canonical" href="https://www.cjsu.ca/contact">
   <meta name="theme-color" content="#0b1a33">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Calgary Jews Stand United">
   <meta property="og:title" content="Get Involved | Calgary Jews Stand United">
-  <meta property="og:description" content="Volunteer, donate, join the mailing list or contact Calgary Jews Stand United.">
+  <meta property="og:description" content="New to Calgary? Part of a Jewish organization? Volunteer, donate, join the mailing list or contact Calgary Jews Stand United.">
   <meta property="og:url" content="https://www.cjsu.ca/contact">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
@@ -46,13 +46,23 @@
       <div class="container">
         <span class="eyebrow">Get involved</span>
         <h1>There&rsquo;s a place for you here</h1>
-        <p class="lead">Whether you support Israel, want to learn more, or want to connect with like-minded people &mdash; we&rsquo;d love to hear from you.</p>
+        <p class="lead">New to Calgary, part of a Jewish organization, or simply want to help Jewish Calgary grow &mdash; we&rsquo;d love to hear from you.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="grid grid--3">
+        <div class="grid grid--2">
+          <div class="card">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></div>
+            <h3>New to Calgary?</h3>
+            <p>Moving here, or looking to (re)connect with Jewish life in the city? <a href="#contact-form">Tell us a bit about you</a> and we&rsquo;ll help you find your people.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2z"/></svg></div>
+            <h3>Represent an organization?</h3>
+            <p>If you lead or sit on the board of a Jewish organization in Calgary, we&rsquo;d like your voice in shaping a shared vision. <a href="#contact-form">Get in touch</a>.</p>
+          </div>
           <div class="card">
             <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-6"/><path d="M8 11V5a2 2 0 1 1 4 0v6"/><path d="M12 9V4a2 2 0 1 1 4 0v7"/><path d="M16 9a2 2 0 1 1 4 0v4a8 8 0 0 1-8 8 7 7 0 0 1-6-3.5L3.5 13a2 2 0 0 1 3.4-2L8 12.5"/></svg></div>
             <h3>Volunteer</h3>
@@ -63,10 +73,10 @@
             <h3>Come to an event</h3>
             <p>The simplest way to start. <a href="events.html">See what&rsquo;s coming up</a>.</p>
           </div>
-          <div class="card">
+          <div class="card" style="grid-column:1/-1">
             <div class="card-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.3 4.5 6.8 4.5c2 0 3.4 1.1 4.2 2.3h2c.8-1.2 2.2-2.3 4.2-2.3 3.5 0 5.8 3.5 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></div>
             <h3>Donate</h3>
-            <p>Our events are community-funded. <a href="https://www.gofundme.com/f/support-cjsu-a-voice-for-unity-and-resilience" target="_blank" rel="noopener">Support CJSU on GoFundMe</a>.</p>
+            <p>Our events, outreach and community conversations are community-funded. <a href="https://www.gofundme.com/f/support-cjsu-a-voice-for-unity-and-resilience" target="_blank" rel="noopener">Support CJSU on GoFundMe</a>.</p>
           </div>
         </div>
       </div>
@@ -77,7 +87,7 @@
         <div>
           <span class="eyebrow">Contact us</span>
           <h2>Send us a message</h2>
-          <p class="lead">Questions, partnership ideas, media requests or volunteering &mdash; we read every message.</p>
+          <p class="lead">Questions, partnership ideas, newcomer welcomes, media requests or volunteering &mdash; we read every message.</p>
           <ul class="contact-list" style="margin-top:2rem">
             <li>
               <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
@@ -98,7 +108,7 @@
           </ul>
         </div>
         <div class="card">
-          <form class="form" data-form="contact" novalidate>
+          <form class="form" id="contact-form" data-form="contact" novalidate>
             <div class="form-row">
               <div>
                 <label for="c-name">Name</label>
@@ -113,6 +123,8 @@
               <label for="c-topic">I&rsquo;m interested in</label>
               <select id="c-topic" name="topic">
                 <option>General question</option>
+                <option>I&rsquo;m new to Calgary</option>
+                <option>Shaping a shared community vision</option>
                 <option>Volunteering</option>
                 <option>Partnering with CJSU</option>
                 <option>Media inquiry</option>
@@ -156,7 +168,7 @@
           <img src="assets/img/logo.svg" alt="" width="40" height="40">
         <span class="brand-text"><strong>CJSU</strong><span>Calgary Jews Stand United</span></span>
           </a>
-          <p>A grassroots Calgary community standing with Israel, standing against antisemitism, and standing together.</p>
+          <p>Building a shared vision for Jewish Calgary &mdash; and a bigger, stronger community to live it.</p>
           <ul class="social ">
             <li><a href="https://www.facebook.com/groups/544717268092708" target="_blank" rel="noopener" aria-label="Facebook group"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3H13.5V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a></li>
             <li><a href="https://www.instagram.com/calgaryjewsstandunited" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
